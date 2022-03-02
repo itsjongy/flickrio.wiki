@@ -7,7 +7,7 @@
 | hashedPassword | varchar   | not null              |
 | email          | varchar   | not null, unique      |
 
-# Images
+# Photos
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
@@ -22,6 +22,7 @@
 | id             | integer   | not null, primary key |
 | userId         | integer   | references User (user.id)|
 | title          | varchar   | not null              |
+
 # Comments
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
