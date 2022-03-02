@@ -8,20 +8,19 @@ flickrio, a flickr clone, is a website for users to share photos of all things S
 
 # 2. Photos
 
-* Logged in users can post question on Spell Overflow.
-* Logged in users can edit and delete their own questions.
-* All users can view a sampling of the most recent questions.
+* Logged in users can post photos.
+* Logged in users can edit and delete their own post.
+* Logged in users can see photos on their main page.
 
 # 3. Albums
 
-* Logged in users can post comments on other user's answers.
-* Logged in users can edit and delete their own answers.
-* All users can view comments on answers.
+* Logged in users can store photos into an album.
+* Logged in users can see photos that are in an album.
 
 # 4. Comments
 
-* All users can search for questions.
-* Displays questions related to search input.
+* Logged in users can comment on a photo.
+* Logged in users can edit and delete their comment.
 
 # 5. Production README
 
