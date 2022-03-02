@@ -1,1 +1,1 @@
-Welcome to the carr wiki!
+Welcome to , where users can post all things Sanrio :)
