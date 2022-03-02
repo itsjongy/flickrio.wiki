@@ -1,4 +1,4 @@
-Spell Overflow, a Stack Overflow clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda (magic related).
+flickrio, a flickr clone, is a website for users to share photos of all things Sanrio related, engage in light discussion, and help the Sanrio ~~cult~~ community grow.
 
 # 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
