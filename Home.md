@@ -1,1 +1,1 @@
-Welcome to , where users can post all things Sanrio :)
+Welcome to , where users can post pictures of all things Sanrio :)
