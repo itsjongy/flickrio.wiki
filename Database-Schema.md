@@ -1,4 +1,4 @@
-Users
+## Users
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
@@ -6,14 +6,14 @@ Users
 | hashedPassword | varchar   | not null              |
 | email          | varchar   | not null, unique      |
 
-Albums
+## Albums
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | userId         | integer   | references User (user.id)|
 | title          | varchar   | not null              |
 
-Images
+## Images
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
@@ -22,7 +22,7 @@ Images
 | imageUrl       | varchar   | not null              |
 | content        | text      | not null              |
 
-Comments
+## Comments
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
