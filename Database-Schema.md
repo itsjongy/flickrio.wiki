@@ -1,3 +1,4 @@
+![flickrshema](https://user-images.githubusercontent.com/93240032/156282737-202180ec-13e3-4147-be2b-8af544b5016a.jpg)
 # Users
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -28,7 +29,5 @@
 | userId         | integer   | references User (user.id)|
 | imageId        | integer   | references Image (image.id)|
 | comment        | text      | not null              |
-
-![flickrshema](https://user-images.githubusercontent.com/93240032/156282737-202180ec-13e3-4147-be2b-8af544b5016a.jpg)
 
 
