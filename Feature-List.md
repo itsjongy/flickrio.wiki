@@ -12,17 +12,12 @@ flickrio, a flickr clone, is a website for users to share photos of all things S
 * Logged in users can edit and delete their own post.
 * Logged in users can see photos on their main page.
 
-### 3. Albums
-
-* Logged in users can store photos into an album.
-* Logged in users can see photos that are in an album.
-
-### 4. Comments
+### 3. Comments
 
 * Logged in users can comment on a photo.
 * Logged in users can edit and delete their comment.
 
-### 5. Production README
+### 4. Production README
 
 * Brief explanation of what the app is and does.
 * How to start development environment
@@ -33,6 +28,6 @@ flickrio, a flickr clone, is a website for users to share photos of all things S
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-### 6. Bonus Features
+### 5. Bonus Features
 
 * TBA
