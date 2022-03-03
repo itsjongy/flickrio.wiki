@@ -12,16 +12,8 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | userId         | integer   | references User (user.id)|
-| albumId        | integer   | references Album (album.id)|
 | imageUrl       | varchar   | not null              |
 | content        | text      | not null              |
-
-# Albums
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key |
-| userId         | integer   | references User (user.id)|
-| title          | varchar   | not null              |
 
 # Comments
 | column name    | data type | details               |
