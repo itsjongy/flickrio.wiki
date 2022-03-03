@@ -1,6 +1,7 @@
-![flickrshema](https://user-images.githubusercontent.com/93240032/156282737-202180ec-13e3-4147-be2b-8af544b5016a.jpg)
+![flickrshema](https://user-images.githubusercontent.com/93240032/156478345-ac383aca-77c4-4dd0-9449-26a9af1e14e3.jpg)
 # Users
-| column name    | data type | details               |
+| colum
+n name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | username       | varchar   | not null, unique      |
