@@ -1,6 +1,6 @@
 flickrio, a flickr clone, is a website for users to share photos of all things Sanrio related, engage in light discussion, and help the Sanrio ~~cult~~ community grow.
 
-### Hosting to Heroku
+### * Hosting to Heroku
 
 ### 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
