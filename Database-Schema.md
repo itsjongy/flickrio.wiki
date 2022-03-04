@@ -8,7 +8,7 @@ https://dbdiagram.io/d/622260c654f9ad109a6067d3
 | hashedPassword | varchar   | not null              |
 | email          | varchar   | not null, unique      |
 
-# Photos
+# Images
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
