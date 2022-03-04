@@ -12,7 +12,7 @@ https://dbdiagram.io/d/622260c654f9ad109a6067d3
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| userId         | integer   | references User (user.id)|
+| userId         | integer   | not null, references User (user.id)|
 | imageUrl       | varchar   | not null              |
 | content        | text      | not null              |
 
@@ -20,8 +20,8 @@ https://dbdiagram.io/d/622260c654f9ad109a6067d3
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| userId         | integer   | references User (user.id)|
-| imageId        | integer   | references Image (image.id)|
+| userId         | integer   | not null, references User (user.id)|
+| imageId        | integer   | not null, references Image (image.id)|
 | comment        | text      | not null              |
 
 
