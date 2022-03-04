@@ -6,7 +6,7 @@ flickrio, a flickr clone, is a website for users to share photos of all things S
 * Users can't use certain features without logging in, such as seeing images/comments.
 * Logged out users are redirected to the landing page.
 
-### 2. Photos
+### 2. Images
 
 * Logged in users can post photos.
 * Logged in users can edit and delete their own post.
